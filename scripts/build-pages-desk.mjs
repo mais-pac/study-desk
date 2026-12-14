@@ -48,6 +48,8 @@ const exportShell = asset('css/export-shell.css');
 const appVersion = createHash('sha256').update(await readFile(join(out,asset('css/app.css')))).digest('hex').slice(0,12);
 await write(exportShell,(await readFile(join(out,exportShell),'utf8')).replace('url("app.css")',`url("app.css?v=${appVersion}")`));
 await copy(new URL('../assets/js/paper-catalog.js',import.meta.url),js('paper-catalog'));
+await copy(new URL('../assets/js/personal-notes.js',import.meta.url),js('personal-notes'));
+await copy(new URL('../assets/css/personal-notes.css',import.meta.url),asset('css/personal-notes.css'));
 await cp('assets/vendor/katex',join(out,'assets/vendor/katex'),{recursive:true});
 const runtimeFile = name => asset(`runtime/${name}`);
 for (const name of ['sql-wasm.js','sql-wasm.wasm']) await copy(new URL(`../node_modules/sql.js/dist/${name}`,import.meta.url),runtimeFile(name));

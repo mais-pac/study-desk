@@ -318,7 +318,7 @@ window.CS = window.CS || {};
     const items = [
       { href: 'index.html', label: 'Home', icon: 'home' },
       { href: 'exams.html', label: 'Exams', icon: 'clipboard' },
-      { href: 'notes.html', label: 'Notes', icon: 'book' },
+      { href: 'notes.html', label: 'Revision notes', icon: 'book' },
       { href: 'code.html', label: 'Pseudo Code', icon: 'code' },
       { href: 'past-papers.html', label: 'Past papers', icon: 'clipboard' },
       { href: 'study-plan.html', label: 'Study plan', icon: 'book' },
