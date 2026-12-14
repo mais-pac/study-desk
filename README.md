@@ -12,6 +12,7 @@ An independent revision workspace for **Cambridge International AS & A Level Com
 | [Topic Analysis](https://mais-pac.github.io/study-desk/analysis.html) | Explore historical topic patterns, mark distributions, and grade thresholds. These are not predictions. |
 | [Past Papers](https://mais-pac.github.io/study-desk/past-papers.html), [Worked Solutions](https://mais-pac.github.io/study-desk/worked-solutions.html), and [Question Bank](https://mais-pac.github.io/study-desk/questions.html) | Open exact question-paper and mark-scheme PDFs under **Paper resources**, review independent walkthroughs, or select questions by topic. |
 | [Coding Studio](https://mais-pac.github.io/study-desk/coding-studio.html) and [Logic Gate Lab](https://mais-pac.github.io/study-desk/logic-gates.html) | Practise SQL, assembly, Python, and pseudocode, or build and test a circuit. The [Pseudocode track](https://mais-pac.github.io/study-desk/coding-studio.html?track=pseudocode#your-turn) has 100 original exercises with separate drafts, tests, hints and solutions. The [AS Pseudocode Library](https://mais-pac.github.io/study-desk/coding-studio.html?track=pseudocode#library) explains the syntax with runnable examples. |
+| [Revision notes](https://mais-pac.github.io/study-desk/notes.html) | Write and format personal notes, draw by hand, and attach files locally. The existing Paper 1 and Paper 2 study notes and revision checkmarks are still available. |
 | [Timed Practice](https://mais-pac.github.io/study-desk/exams.html) and [Progress](https://mais-pac.github.io/study-desk/progress.html) | Open **Study Desk practice** or import the Teacher quizzes separately. Self-mark written answers and review attempt history. |
 
 ## Public and private editions
@@ -27,6 +28,8 @@ An independent revision workspace for **Cambridge International AS & A Level Com
 3. **Teacher quizzes** lists the mock and all imported chapter quizzes together. Open, resume, or retake any set. Check **Progress → Attempt history** for imported results. A resumed draft keeps its original deadline.
 
 A definitions-only Teacher quiz JSON can be imported directly with step 2; it does not contain your previous attempts or drafts. Keep any backup file private. This moves browser records; it does not migrate logins, server-only scores, or create cross-device sync on the public site.
+
+Personal revision notes and their attachments are separate from the timed-practice backup. They are saved only in the browser where you write them; use **Export note** to download a formatted HTML copy and download attachments separately if you need to move them.
 
 ## Mark schemes
 

@@ -76,8 +76,9 @@
       });
 
       /* deep link, e.g. notes.html?paper=paper-1#info-rep, or a topic id */
-      const hash = decodeURIComponent(location.hash.replace('#', ''));
-      if (hash) {
+      let hash = '';
+      try { hash = decodeURIComponent(location.hash.replace('#', '')); } catch (_) { /* ignore invalid fragments */ }
+      if (hash && !['my-notes','personal-notes','study-notes','upload-files'].includes(hash)) {
         const el = document.getElementById(hash) ||
           document.getElementById(hash.replace(/^(\d+)-/, '')) ||
           [...document.querySelectorAll('#noteBody h2')].find((h) => h.id.includes(hash));

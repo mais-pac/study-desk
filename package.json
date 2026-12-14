@@ -11,7 +11,8 @@
     "build:public-reader": "node scripts/build-public-reader.mjs",
     "test:mark-schemes": "npm run build:public-reader && node --test scripts/test-mark-scheme-reader.mjs",
     "build:pages": "node scripts/build-pages-desk.mjs",
-    "test:pages": "npm run build:pages && node --test scripts/test-pages-desk.mjs"
+    "test:pages": "npm run build:pages && node --test scripts/test-pages-desk.mjs scripts/test-personal-notes.mjs",
+    "test:personal-notes": "node --test scripts/test-personal-notes.mjs"
   },
   "keywords": [
     "9618",

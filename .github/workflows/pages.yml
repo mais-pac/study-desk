@@ -16,11 +16,14 @@ on:
       - scripts/lib/pages-*.mjs
       - scripts/lib/worked-coaching.js
       - scripts/*mark-scheme*
+      - scripts/test-personal-notes.mjs
       - scripts/build-public-reader.mjs
       - assets/css/mark-scheme.css
+      - assets/css/personal-notes.css
       - assets/css/reference-reader.css
       - assets/js/mark-scheme-*.mjs
       - assets/js/paper-catalog.js
+      - assets/js/personal-notes.js
       - assets/data/mark-scheme-locators.json
       - assets/vendor/katex/**
   workflow_dispatch:
@@ -143,6 +146,13 @@ jobs:
           fi
           get 'progress.html' > /tmp/cs9618-progress.html
           grep -Fq 'Backup / restore' /tmp/cs9618-progress.html
+          get 'notes.html' > /tmp/cs9618-notes.html
+          grep -Fq 'id="personal-notes"' /tmp/cs9618-notes.html
+          grep -Fq 'id="study-notes"' /tmp/cs9618-notes.html
+          get 'assets/js/personal-notes.js' > /tmp/cs9618-personal-notes.js
+          grep -Fq 'cs9618.personal-notes.v1' /tmp/cs9618-personal-notes.js
+          get 'assets/css/personal-notes.css' > /tmp/cs9618-personal-notes.css
+          grep -Fq '.personal-editor-body' /tmp/cs9618-personal-notes.css
           get 'mark-schemes/' > /tmp/cs9618-reader.html
           grep -Fq 'Mark Scheme Reader' /tmp/cs9618-reader.html
           get 'papers/9618-42-mj-2026.html' > /tmp/cs9618-paper.html
